@@ -1,12 +1,12 @@
-# tmux shortcuts & cheatsheet
+# tmux atalhos do tmux e dicas.
 
-start new:
+Iniciar nova sessão:
 
     tmux
 
-start new with session name:
+Começar uma sessão atribuindo um nome:
 
-    tmux new -s myname
+    tmux new -s nomedasessão
 
 attach:
 
