@@ -1,3 +1,6 @@
+# Configuração:
+https://github.com/gpakosz/.tmux
+
 # tmux atalhos do tmux e dicas.
 
 Iniciar nova sessão:
